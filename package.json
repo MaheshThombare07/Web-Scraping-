@@ -1,0 +1,15 @@
+{
+  "name": "card-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Automated credit card web scraping system using Playwright and XLSX",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "playwright": "^1.52.0",
+    "xlsx": "^0.18.5"
+  }
+}
